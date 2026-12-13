@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1420">
+    <title>HR Genesis Studios</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1420;
+            color: #ffffff;
+        }
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #101c2d, #213449);
+            border-bottom: 2px solid #c9a65c;
+        }
+
+        h1 {
+            color: #e6c47e;
+            font-size: clamp(28px, 6vw, 48px);
+            letter-spacing: 3px;
+        }
+
+        header p {
+            color: #bcc9d6;
+            font-size: 18px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #e6c47e;
+        }
+
+        .games {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .game {
+            background: #152334;
+            border: 1px solid #35465b;
+            border-radius: 16px;
+            padding: 28px;
+        }
+
+        .status {
+            color: #e6c47e;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        a {
+            color: #e6c47e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid #35465b;
+            color: #a9b7c7;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HR GENESIS STUDIOS</h1>
+    <p>Todo grande mundo tem um começo.</p>
+</header>
+
+<main>
+
+    <h2>Sobre o estúdio</h2>
+
+    <p>
+        A HR Genesis Studios é um estúdio independente
+        dedicado ao desenvolvimento de jogos digitais,
+        unindo criatividade, tecnologia e propósito.
+    </p>
+
+    <h2>Nossos jogos</h2>
+
+    <div class="games">
+
+        <article class="game">
+            <span class="status">Em fase de testes</span>
+            <h2>Bíblia Cruzada</h2>
+            <p>A Jornada da Palavra</p>
+            <p>
+                Explore as Escrituras através de desafios,
+                palavras cruzadas e aventuras bíblicas.
+                Aprenda enquanto joga.
+            </p>
+        </article>
+
+        <article class="game">
+            <span class="status">Em desenvolvimento</span>
+            <h2>Warriors Rise 3D</h2>
+            <p>
+                Uma aventura em 3D inspirada em
+                histórias e personagens bíblicos.
+            </p>
+        </article>
+
+    </div>
+
+</main>
+
+<footer>
+    &copy; 2026 HR Genesis Studios.
+    Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
